@@ -1,0 +1,75 @@
+{
+  "best_model_name": "Random Forest",
+  "feature_names": [
+    "domain_length",
+    "tld_length",
+    "num_subdomains",
+    "is_domain_ip",
+    "is_https",
+    "domain_num_letters",
+    "domain_letter_ratio",
+    "domain_num_digits",
+    "domain_digit_ratio",
+    "domain_num_hyphens",
+    "domain_num_dots",
+    "char_continuation_rate",
+    "domain_entropy",
+    "has_at_symbol",
+    "has_obfuscation",
+    "num_obfuscated_chars",
+    "num_equals",
+    "num_qmark",
+    "num_ampersand",
+    "has_port",
+    "has_double_slash_in_path",
+    "suspicious_keyword_count"
+  ],
+  "label_mapping": {
+    "0": "Phishing",
+    "1": "Legitimate"
+  },
+  "train_rows": 188296,
+  "test_rows": 47074,
+  "comparison": [
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.958385,
+      "ROC_AUC": 0.975718,
+      "Macro_F1": 0.957178,
+      "Phishing_Precision": 0.975822,
+      "Phishing_Recall": 0.925487,
+      "Phishing_F1": 0.949989,
+      "Train_Time_Sec": 8.738547
+    },
+    {
+      "Model": "XGBoost",
+      "Accuracy": 0.956558,
+      "ROC_AUC": 0.974687,
+      "Macro_F1": 0.955276,
+      "Phishing_Precision": 0.975212,
+      "Phishing_Recall": 0.921707,
+      "Phishing_F1": 0.947705,
+      "Train_Time_Sec": 2.72386
+    },
+    {
+      "Model": "Decision Tree",
+      "Accuracy": 0.956282,
+      "ROC_AUC": 0.969958,
+      "Macro_F1": 0.954995,
+      "Phishing_Precision": 0.974595,
+      "Phishing_Recall": 0.921657,
+      "Phishing_F1": 0.947387,
+      "Train_Time_Sec": 0.741865
+    },
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.935123,
+      "ROC_AUC": 0.954445,
+      "Macro_F1": 0.932741,
+      "Phishing_Precision": 0.970734,
+      "Phishing_Recall": 0.874453,
+      "Phishing_F1": 0.920082,
+      "Train_Time_Sec": 0.907393
+    }
+  ]
+}

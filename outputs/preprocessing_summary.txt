@@ -1,0 +1,22 @@
+=================================================================
+PREPROCESSING SUMMARY
+=================================================================
+Raw rows loaded:        235,795
+Duplicate URLs removed: 425
+Unique URLs retained:   235,370
+Extracted features:     22
+Constant features:      []
+Nulls in feature matrix: 0
+Infs in feature matrix:  0
+
+Train set (80%): 188,296 rows x 23 cols
+  Phishing (0):   80,416 (42.71%)
+  Legitimate (1): 107,880 (57.29%)
+
+Test set  (20%): 47,074 rows x 23 cols
+  Phishing (0):   20,104 (42.71%)
+  Legitimate (1): 26,970 (57.29%)
+
+Saved train CSV: data\processed\train.csv
+Saved test CSV:  data\processed\test.csv
+Elapsed time:    11.72 seconds
